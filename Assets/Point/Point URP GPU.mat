@@ -116,6 +116,9 @@ Material:
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
+    - Color_50740c6328c746d89d2fc466ea5edc74: {r: 0.5849056, g: 0, b: 0, a: 0}
+    - Color_5691f1098a6044dcb2fd41b9e79001e2: {r: 1, g: 0.47111583, b: 0.44, a: 0}
+    - Color_81c9c83bbc294b7fa409091ae54b57af: {r: 0.9528302, g: 0.9528302, b: 0.9528302, a: 0}
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
